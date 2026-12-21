@@ -107,11 +107,13 @@ Diseño, construyo y opero sistemas completos en producción —desde **ERPs de 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🦷 DentalFix Desktop ERP + Catalina AI</h3>
+      <img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/dentalfix-logo.png" width="60" height="60" align="left" alt="DentalFix Desktop Logo" />
+      <h3>&nbsp;DentalFix Desktop ERP + Catalina AI</h3>
       <p>
-        <img src="https://img.shields.io/badge/Privado-Producci%C3%B3n%20Comercial-10B981?style=flat-square" alt="Producción" />
+        &nbsp;<img src="https://img.shields.io/badge/Privado-Producci%C3%B3n%20Comercial-10B981?style=flat-square" alt="Producción" />
         <img src="https://img.shields.io/badge/Windows%20Desktop-0078D6?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDUuNSAxMC41IDQuNXY3SDN2LTZ6bTAgMTMgNy41IDF2LTdIM3Y2em04LjUgMS4xNUwyMSAyMXYtOC41aC05LjV2Ny4xNXptMC0xNS4zdjcuMTVIMjFWM2wtOS41IDEuMzV6Ii8%2BPC9zdmc%2B" alt="Windows" />
       </p>
+      <br clear="left" />
       <p>ERP/CRM de escritorio para operación técnica CAD/CAM dental (fresadoras CEREC, escáneres Primescan/Omnicam, estaciones clínicas). Incluye tablero <b>Kanban ITIL/SLA</b>, inventario, motor tributario chileno completo (<b>IVA 19%, exenta, boletas SII 15.25%, CLP/USD/UF, PDF/QR</b>) y asistente local <b>Catalina AI</b> con búsqueda <b>RAG (BM25)</b> sobre manuales PDF, voz <b>Faster-Whisper STT + Qwen3-TTS</b> y pasarela <b>WhatsApp HITL</b>.</p>
       <p>
         <img src="https://img.shields.io/badge/Electron_32-47848F?style=flat-square&logo=electron&logoColor=white" />
@@ -123,11 +125,13 @@ Diseño, construyo y opero sistemas completos en producción —desde **ERPs de 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 DentalFix Web — <a href="https://www.dentalfix.cl">www.dentalfix.cl</a></h3>
+      <a href="https://www.dentalfix.cl"><img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/dentalfix-logo.png" width="60" height="60" align="left" alt="DentalFix Web Logo" /></a>
+      <h3>&nbsp;DentalFix Web — <a href="https://www.dentalfix.cl">www.dentalfix.cl</a></h3>
       <p>
-        <a href="https://www.dentalfix.cl"><img src="https://img.shields.io/badge/Web%20en%20Vivo-dentalfix.cl-0284C7?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDEwIDEwQTEwIDEwIDAgMCAwIDEyIDJ6bTYuOTMgOWgtMy4wMmExNS42IDE1LjYgMCAwIDAtMS4xOC01LjAxQTguMDMgOC4wMyAwIDAgMSAxOC45MyAxMXpNMTIgNC4wNGMuODMgMS4yIDEuNTggMy4xNiAxLjg4IDYuOTZoLTMuNzZjLjMtMy44IDEuMDUtNS43NiAxLjg4LTYuOTZ6TTQuMDcgMTNoMy4wMmMuMTYgMS44Mi41OCAzLjU1IDEuMTggNS4wMUE4LjAzIDguMDMgMCAwIDEgNC4wNyAxM3ptMy4wMi0ySDQuMDdhOC4wMyA4LjAzIDAgMCAxIDQuMi01LjAxQTE1LjYgMTUuNiAwIDAgMCA3LjA5IDExek0xMiAxOS45NmMtLjgzLTEuMi0xLjU4LTMuMTYtMS44OC02Ljk2aDMuNzZjLS4zIDMuOC0xLjA1IDUuNzYtMS44OCA2Ljk2ek0xNC43MyAxOC4wMUExNS42IDE1LjYgMCAwIDAgMTUuOTEgMTNoMy4wMmE4LjAzIDguMDMgMCAwIDEtNC4yIDUuMDF6Ii8%2BPC9zdmc%2B" alt="Web" /></a>
+        &nbsp;<a href="https://www.dentalfix.cl"><img src="https://img.shields.io/badge/Web%20en%20Vivo-dentalfix.cl-0284C7?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDEwIDEwQTEwIDEwIDAgMCAwIDEyIDJ6bTYuOTMgOWgtMy4wMmExNS42IDE1LjYgMCAwIDAtMS4xOC01LjAxQTguMDMgOC4wMyAwIDAgMSAxOC45MyAxMXpNMTIgNC4wNGMuODMgMS4yIDEuNTggMy4xNiAxLjg4IDYuOTZoLTMuNzZjLjMtMy44IDEuMDUtNS43NiAxLjg4LTYuOTZ6TTQuMDcgMTNoMy4wMmMuMTYgMS44Mi41OCAzLjU1IDEuMTggNS4wMUE4LjAzIDguMDMgMCAwIDEgNC4wNyAxM3ptMy4wMi0ySDQuMDdhOC4wMyA4LjAzIDAgMCAxIDQuMi01LjAxQTE1LjYgMTUuNiAwIDAgMCA3LjA5IDExek0xMiAxOS45NmMtLjgzLTEuMi0xLjU4LTMuMTYtMS44OC02Ljk2aDMuNzZjLS4zIDMuOC0xLjA1IDUuNzYtMS44OCA2Ljk2ek0xNC43MyAxOC4wMUExNS42IDE1LjYgMCAwIDAgMTUuOTEgMTNoMy4wMmE4LjAzIDguMDMgMCAwIDEtNC4yIDUuMDF6Ii8%2BPC9zdmc%2B" alt="Web" /></a>
         <img src="https://img.shields.io/badge/Privado-Producci%C3%B3n-10B981?style=flat-square" alt="Privado" />
       </p>
+      <br clear="left" />
       <p>Plataforma web corporativa en producción con <b>Service Tracker</b> público para seguimiento en vivo de órdenes técnicas, marketplace de equipamiento odontológico, sistema de reseñas de clientes verificadas mediante código <b>OTP</b> y panel administrativo seguro con validación criptográfica <b>HMAC / JWT</b> y optimización de imágenes con <code>sharp</code>.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -140,10 +144,12 @@ Diseño, construyo y opero sistemas completos en producción —desde **ERPs de 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💼 TigerTech Business OS</h3>
+      <img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/tigertech-logo.png" width="60" height="60" align="left" alt="TigerTech Business OS Logo" />
+      <h3>&nbsp;TigerTech Business OS</h3>
       <p>
-        <img src="https://img.shields.io/badge/Privado-Colaborativo%20%2F%20SaaS-6366F1?style=flat-square" alt="Colaborativo" />
+        &nbsp;<img src="https://img.shields.io/badge/Privado-Colaborativo%20%2F%20SaaS-6366F1?style=flat-square" alt="Colaborativo" />
       </p>
+      <br clear="left" />
       <p>Sistema operativo de negocios modular que integra tienda online de servicios TI, <b>cotizador inteligente con recálculo server-side</b>, CRM comercial, generación automática de 4 documentos editables (contrato, cotización, cronograma y condiciones), gestión financiera, auditoría completa (<code>AuditLog</code>), sesiones seguras con <b>Argon2</b> y <b>Agente Comercial IA</b> multi-modelo supervisado.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -154,10 +160,12 @@ Diseño, construyo y opero sistemas completos en producción —desde **ERPs de 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏙️ Ecosistema CityCare / BeCare</h3>
+      <img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/citycare-logo.svg" width="60" height="60" align="left" alt="CityCare Logo" />
+      <h3>&nbsp;Ecosistema CityCare / BeCare</h3>
       <p>
-        <img src="https://img.shields.io/badge/Privado-Startup%20%2F%20Start--Up%20Chile-0D9488?style=flat-square" alt="Startup" />
+        &nbsp;<img src="https://img.shields.io/badge/Privado-Startup%20%2F%20Start--Up%20Chile-0D9488?style=flat-square" alt="Startup" />
       </p>
+      <br clear="left" />
       <p>Plataforma geoespacial web y móvil Android (<b>Economía Plateada 50+ · WCAG AA/AAA</b>) que conecta a personas mayores y vecinos con pymes y ferias libres cercanas, precios colaborativos en CLP, autenticación con <b>RUT chileno + OTP</b> y ruteo peatonal accesible calle por calle. Incluye simulador interactivo y experiencia evolutiva multi-stack en equipo (React/Supabase, Angular 21 y CodeIgniter/MariaDB).</p>
       <p>
         <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -171,10 +179,12 @@ Diseño, construyo y opero sistemas completos en producción —desde **ERPs de 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔄 HistSync — AI Sync & MCP Server</h3>
+      <img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/histsync-logo.png" width="60" height="60" align="left" alt="HistSync Logo" />
+      <h3>&nbsp;HistSync — AI Sync & MCP Server</h3>
       <p>
-        <img src="https://img.shields.io/badge/Privado-Developer%20Tooling-8B5CF6?style=flat-square" alt="Dev Tooling" />
+        &nbsp;<img src="https://img.shields.io/badge/Privado-Developer%20Tooling-8B5CF6?style=flat-square" alt="Dev Tooling" />
       </p>
+      <br clear="left" />
       <p>Aplicación de escritorio multiplataforma (Windows, macOS y Linux) <b>100% offline-first</b> para sincronización bidireccional en vivo de historiales de desarrollo con IA (<b>OpenCode ⇄ Antigravity</b>). Incorpora buscador full-text <b>SQLite + FTS5</b> con sanitización de secretos, <b>Servidor MCP</b> con 5 herramientas para agentes y licenciamiento criptográfico offline firmado con <b>Ed25519</b>.</p>
       <p>
         <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=black" />
@@ -185,18 +195,36 @@ Diseño, construyo y opero sistemas completos en producción —desde **ERPs de 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌊 SafeWave · API Monitoreo · CryptolinkAPP</h3>
+      <img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/safewave-logo.svg" width="60" height="60" align="left" alt="SafeWave Logo" />
+      <h3>&nbsp;SafeWave — Seguridad Comunitaria</h3>
       <p>
-        <img src="https://img.shields.io/badge/Privado-Colaborativo%20%26%20Mobile-F59E0B?style=flat-square" alt="Colaborativo" />
+        &nbsp;<img src="https://img.shields.io/badge/Privado-Colaborativo%20%2F%20Geo--Seguridad-114A8D?style=flat-square" alt="SafeWave" />
       </p>
-      <p><b>SafeWave:</b> Plataforma colaborativa de seguridad comunitaria con nodos vecinales geolocalizados, alertas en tiempo real, botón de pánico, mensajería vecinal y mapas interactivos.<br/><b>API Monitoreo & CryptolinkAPP:</b> Desarrollo colaborativo de servicios backend de monitoreo en Python y aplicación móvil nativa compilada con Android SDK / C / Gradle.</p>
+      <br clear="left" />
+      <p>Plataforma colaborativa de seguridad vecinal diseñada para conectar comunidades mediante <b>nodos vecinales geolocalizados</b>, reporte de incidentes y alertas de emergencia en tiempo real, botón de pánico de activación rápida, mensajería comunitaria/familiar y panel estadístico sobre mapas interactivos con <b>Leaflet.js</b>.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript_SPA-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
         <img src="https://img.shields.io/badge/Leaflet.js-199900?style=flat-square&logo=leaflet&logoColor=white" />
         <img src="https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android_%2F_C-3DDC84?style=flat-square&logo=android&logoColor=black" />
+        <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="https://raw.githubusercontent.com/JuanGonzalez29/JuanGonzalez29/main/assets/cryptolink-logo.png" width="60" height="60" align="left" alt="CryptolinkAPP Logo" />
+      <h3>&nbsp;CryptolinkAPP &amp; API de Monitoreo</h3>
+      <p>
+        &nbsp;<img src="https://img.shields.io/badge/Privado-Mobile%20Nativo%20%26%20Backend-F59E0B?style=flat-square" alt="Mobile & Backend" />
+      </p>
+      <br clear="left" />
+      <p>Desarrollo de aplicación móvil nativa compilada con <b>Android SDK / C (NDK) / Gradle Kotlin DSL</b> (<b>CryptolinkAPP</b>) orientada a seguridad y conectividad móvil, junto con participación colaborativa en servicios backend de telemetría y supervisión en <b>Python</b> (<b>API Monitoreo</b>).</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=flat-square&logo=android&logoColor=black" />
+        <img src="https://img.shields.io/badge/C_%2F_NDK-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+        <img src="https://img.shields.io/badge/Python_API-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
       </p>
     </td>
   </tr>
