@@ -101,7 +101,7 @@
       </p>
       <p>
         <b>Ecosistema ERP Desktop + Catalina AI &amp; Plataforma Web Comercial:</b><br/>
-        • <b>DentalFix Desktop:</b> Sistema ERP/CRM Windows para gestión técnica de equipamiento odontológico CAD/CAM (CEREC, Primescan/Omnicam) con tablero Kanban ITIL/SLA, inventario, motor tributario chileno completo (IVA 19%, exenta, boletas SII 15.25%, CLP/USD/UF, PDF/QR), asistente local <b>Catalina AI</b> (búsqueda <b>RAG BM25</b> sobre manuales técnicos PDF + voz <b>Faster-Whisper STT / Qwen3-TTS</b>) y pasarela <b>WhatsApp HITL</b>.<br/>
+        • <b>DentalFix Desktop:</b> Sistema ERP/CRM Windows para gestión técnica de equipamiento odontológico CAD/CAM (CEREC, Primescan/Omnicam entre otros) con tablero Kanban ITIL/SLA, inventario, motor tributario chileno completo (IVA 19%, exenta, boletas SII 15.25%, CLP/USD/UF, PDF/QR), asistente local <b>Catalina AI</b> (búsqueda <b>RAG BM25</b> sobre manuales técnicos PDF + voz <b>Faster-Whisper STT / Qwen3-TTS</b>) y pasarela <b>WhatsApp HITL</b>.<br/>
         • <b>DentalFix Web (<a href="https://www.dentalfix.cl">dentalfix.cl</a>):</b> Portal corporativo con <i>Service Tracker</i> público de órdenes en vivo, marketplace de equipamiento, reseñas verificadas vía OTP y seguridad criptográfica <code>HMAC / JWT</code>.
       </p>
       <p>
