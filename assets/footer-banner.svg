@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="105" viewBox="0 0 1200 105">\n  <defs>\n    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">\n      <stop offset="0%" stop-color="#38BDF8"/>\n      <stop offset="100%" stop-color="#6366F1"/>\n    </linearGradient>\n  </defs>\n  <rect width="1200" height="105" fill="#0F172A"/>\n  <!-- Top glow -->\n  <rect y="0" width="1200" height="15" fill="url(#glowGrad)" opacity="0.6"/>\n  <text x="600" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, system-ui, sans-serif" font-size="20">Disponible en Santiago (residencia propia) · Concepción / Biobío · Remoto</text>\n</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="105" viewBox="0 0 1200 105">
+  <defs>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="84%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerCyan" cx="0%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cornerViolet" cx="100%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="lineGlow" x="-5%" y="-400%" width="110%" height="900%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="105" fill="#0F172A"/>
+  <rect width="1200" height="105" fill="url(#cornerCyan)"/>
+  <rect width="1200" height="105" fill="url(#cornerViolet)"/>
+
+  <!-- Resplandor superior cian-violeta -->
+  <rect x="0" y="0" width="1200" height="7" fill="url(#topLine)" filter="url(#lineGlow)" opacity="0.75"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#topLine)"/>
+
+  <text x="600" y="52" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="19" font-weight="600" letter-spacing="0.2">Disponible en Santiago (residencia propia) · Concepción / Biobío · Remoto</text>
+
+  <!-- Puntos decorativos -->
+  <path d="M566 74 L570.5 78.5 L566 83 L561.5 78.5 Z" fill="#38BDF8" fill-opacity="0.9"/>
+  <path d="M600 74 L604.5 78.5 L600 83 L595.5 78.5 Z" fill="#6366F1" fill-opacity="0.9"/>
+  <path d="M634 74 L638.5 78.5 L634 83 L629.5 78.5 Z" fill="#94A3B8" fill-opacity="0.7"/>
+</svg>

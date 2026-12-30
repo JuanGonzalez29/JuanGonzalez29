@@ -1,4 +1,7 @@
+<div align="center">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Hero Banner" />
 
+  <br/>
 
   <a href="https://www.linkedin.com/in/juan-pablo-gonzalez-mellado-179b63251/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-4F46E5?style=for-the-badge&labelColor=1E293B&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:JuanPabloGonzalez1991@outlook.com"><img src="https://img.shields.io/badge/Email-JuanPabloGonzalez1991%40outlook.com-0284C7?style=for-the-badge&labelColor=1E293B&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTIwIDRINGMtMS4xIDAtMiAuOS0yIDJ2MTJjMCAxLjEuOSAyIDIgMmgxNmMxLjEgMCAyLS45IDItMlY2YzAtMS4xLS45LTItMi0yem0wIDQtOCA1LTgtNVY2bDggNSA4LTV2MnoiLz48L3N2Zz4%3D" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.dentalfix.cl"><img src="https://img.shields.io/badge/Producci%C3%B3n-www.dentalfix.cl-0D9488?style=for-the-badge&labelColor=1E293B&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTEyIDJhMTAgMTAgMCAxIDAgMTAgMTBBMTAgMTAgMCAwIDAgMTIgMnptNi45MyA5aC0zLjAyYTE1LjYgMTUuNiAwIDAgMC0xLjE4LTUuMDFBOC4wMyA4LjAzIDAgMCAxIDE4LjkzIDExek0xMiA0LjA0Yy44MyAxLjIgMS41OCAzLjE2IDEuODggNi45NmgtMy43NmMuMy0zLjggMS4wNS01Ljc2IDEuODgtNi45NnpNNC4wNyAxM2gzLjAyYy4xNiAxLjgyLjU4IDMuNTUgMS4xOCA1LjAxQTguMDMgOC4wMyAwIDAgMSA0LjA3MTN6bTMuMDItMkg0LjA3YTguMDMgOC4wMyAwIDAgMSA0LjItNS4wMUE1LjYgMTUuNiAwIDAgMCA3LjA5IDExejEyIDE5Ljk2Yy0uODMtMS4yLTEuNTgtMy4xNi0xLjg4LTYuOTZoMy43NmMtLjMgMy44LTEuMDUgNS43Ni0xLjg4IDYuOTZ6TTE0LjczIDE4LjAxQTE1LjYgMTUuNiAwIDAgMCAxNS45MSAxM2gzLjAyYTguMDMgOC4wMyAwIDAgMS00LjIgNS4wMXoiLz48L3N2Zz4%3D" alt="DentalFix Web" /></a>
 </div>
@@ -25,9 +28,9 @@
     <td>
       <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
       <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript_ES6+-1E293B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/JavaScript_ES6+-1E293B?style=flat-square&logo=javascript&logoColor=F8FAFC" alt="JavaScript" />
       <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="SQL" />
-      <img src="https://img.shields.io/badge/PHP_8-1E293B?style=flat-square&logo=php&logoColor=6366F1" alt="PHP" />
+      <img src="https://img.shields.io/badge/PHP_8-1E293B?style=flat-square&logo=php&logoColor=818CF8" alt="PHP" />
       <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-1E293B?style=flat-square&logo=html5&logoColor=38BDF8" alt="HTML5 CSS3" />
       <img src="https://img.shields.io/badge/Bash_%26_PowerShell-1E293B?style=flat-square&logo=gnubash&logoColor=94A3B8" alt="Bash" />
     </td>
@@ -39,10 +42,10 @@
       <img src="https://img.shields.io/badge/Next.js_15-1E293B?style=flat-square&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js" />
       <img src="https://img.shields.io/badge/Electron_32-1E293B?style=flat-square&logo=electron&logoColor=38BDF8" alt="Electron" />
       <img src="https://img.shields.io/badge/Tauri-1E293B?style=flat-square&logo=tauri&logoColor=38BDF8" alt="Tauri" />
-      <img src="https://img.shields.io/badge/Angular-1E293B?style=flat-square&logo=angular&logoColor=6366F1" alt="Angular" />
+      <img src="https://img.shields.io/badge/Angular-1E293B?style=flat-square&logo=angular&logoColor=818CF8" alt="Angular" />
       <img src="https://img.shields.io/badge/Capacitor_Android-1E293B?style=flat-square&logo=capacitor&logoColor=38BDF8" alt="Capacitor" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=6366F1" alt="Vite" />
+      <img src="https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=818CF8" alt="Vite" />
     </td>
   </tr>
   <tr>
@@ -51,7 +54,7 @@
       <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Django-1E293B?style=flat-square&logo=django&logoColor=38BDF8" alt="Django" />
       <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
-      <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=6366F1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=818CF8" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/SQLite_WAL_%2F_FTS5-1E293B?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
       <img src="https://img.shields.io/badge/Supabase-1E293B?style=flat-square&logo=supabase&logoColor=38BDF8" alt="Supabase" />
       <img src="https://img.shields.io/badge/Firebase_Admin-1E293B?style=flat-square&logo=firebase&logoColor=38BDF8" alt="Firebase" />
@@ -62,23 +65,23 @@
     <td><b>Infraestructura &amp; SO</b></td>
     <td>
       <img src="https://img.shields.io/badge/Linux_Admin-1E293B?style=flat-square&logo=linux&logoColor=38BDF8" alt="Linux" />
-      <img src="https://img.shields.io/badge/Windows_%26_Windows_Server-1E293B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTMgNS41IDEwLjUgNC41djdIM3YtNnptMCAxMyA3LjUgMXYtN0gzdjZ6bTguNSAxLjE1TDIxIDIxdC04LjVoLTkuNXY3LjE1em0wLTE1LjN2Ny4xNUgyMVYzbC05LjUgMS4zNXoiLz48L3N2Zz4%3D&logoColor=38BDF8" alt="Windows Server" />
+      <img src="https://img.shields.io/badge/Windows_%26_Windows_Server-1E293B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTMgNS41IDEwLjUgNC41djdIM3YtNnptMCAxMyA3LjUgMXYtN0gzdjZ6bTguNSAxLjE1TDIxIDIxdi04LjVoLTkuNXY3LjE1em0wLTE1LjN2Ny4xNUgyMVYzbC05LjUgMS4zNXoiLz48L3N2Zz4%3D&logoColor=38BDF8" alt="Windows Server" />
       <img src="https://img.shields.io/badge/macOS-1E293B?style=flat-square&logo=apple&logoColor=94A3B8" alt="macOS" />
-      <img src="https://img.shields.io/badge/Redes_LAN%2FWAN_%C2%B7_TCP%2FIP-1E293B?style=flat-square&color=1E293B" alt="Redes TCP/IP" />
+      <img src="https://img.shields.io/badge/Redes_LAN%2FWAN_%C2%B7_TCP%2FIP-1E293B?style=flat-square" alt="Redes TCP/IP" />
       <img src="https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
-      <img src="https://img.shields.io/badge/Git_%26_GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=6366F1" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Hardware_%26_CAD%2FCAM-1E293B?style=flat-square&color=1E293B" alt="Hardware CAD/CAM" />
+      <img src="https://img.shields.io/badge/Git_%26_GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=818CF8" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Hardware_%26_CAD%2FCAM-1E293B?style=flat-square" alt="Hardware CAD/CAM" />
     </td>
   </tr>
   <tr>
     <td><b>IA, Geo &amp; Seguridad</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Google_Gemini-1E293B?style=flat-square&logo=googlegemini&logoColor=6366F1" alt="Google Gemini" />
-      <img src="https://img.shields.io/badge/Local_LLMs_%C2%B7_RAG_(BM25)-1E293B?style=flat-square&color=6366F1" alt="Local RAG" />
-      <img src="https://img.shields.io/badge/MCP_Server-1E293B?style=flat-square&color=38BDF8" alt="MCP Server" />
-      <img src="https://img.shields.io/badge/Faster--Whisper_STT_%C2%B7_TTS-1E293B?style=flat-square&color=1E293B" alt="Whisper TTS" />
+      <img src="https://img.shields.io/badge/Google_Gemini-1E293B?style=flat-square&logo=googlegemini&logoColor=818CF8" alt="Google Gemini" />
+      <img src="https://img.shields.io/badge/Local_LLMs_%C2%B7_RAG_(BM25)-1E293B?style=flat-square" alt="Local RAG" />
+      <img src="https://img.shields.io/badge/MCP_Server-1E293B?style=flat-square" alt="MCP Server" />
+      <img src="https://img.shields.io/badge/Faster--Whisper_STT_%C2%B7_TTS-1E293B?style=flat-square" alt="Whisper TTS" />
       <img src="https://img.shields.io/badge/MapLibre_%C2%B7_OSM_%C2%B7_OSRM-1E293B?style=flat-square&logo=openstreetmap&logoColor=38BDF8" alt="OpenStreetMap" />
-      <img src="https://img.shields.io/badge/Ed25519_%C2%B7_Argon2_%C2%B7_HMAC_%C2%B7_JWT-1E293B?style=flat-square&color=6366F1" alt="Seguridad" />
+      <img src="https://img.shields.io/badge/Ed25519_%C2%B7_Argon2_%C2%B7_HMAC_%C2%B7_JWT-1E293B?style=flat-square" alt="Seguridad" />
     </td>
   </tr>
 </table>
@@ -96,7 +99,7 @@
         <a href="https://www.dentalfix.cl"><img src="./assets/dentalfix-wordmark.svg" height="62" alt="DentalFix" /></a>
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Estado-Producci%C3%B3n_Comercial-38BDF8?style=flat-square&labelColor=1E293B" alt="Producción Comercial" />
+        <img src="https://img.shields.io/badge/Estado-Producci%C3%B3n_Comercial-0D9488?style=flat-square&labelColor=1E293B" alt="Producción Comercial" />
         <a href="https://www.dentalfix.cl"><img src="https://img.shields.io/badge/Web_en_Vivo-www.dentalfix.cl-6366F1?style=flat-square&labelColor=1E293B" alt="dentalfix.cl" /></a>
         <img src="https://img.shields.io/badge/Repositorio-Privado_(Desktop_%2B_Web)-94A3B8?style=flat-square&labelColor=1E293B" alt="Privado" />
       </p>
@@ -113,7 +116,7 @@
         <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
         <img src="https://img.shields.io/badge/SQLite_WAL-1E293B?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
-        <img src="https://img.shields.io/badge/Firebase_RTDB-1E293B?style=flat-square&logo=firebase&logoColor=6366F1" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Firebase_RTDB-1E293B?style=flat-square&logo=firebase&logoColor=818CF8" alt="Firebase" />
         <img src="https://img.shields.io/badge/WhatsApp_HITL-1E293B?style=flat-square&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp" />
       </p>
     </td>
@@ -138,8 +141,8 @@
         <img src="https://img.shields.io/badge/Tauri-1E293B?style=flat-square&logo=tauri&logoColor=38BDF8" alt="Tauri" />
         <img src="https://img.shields.io/badge/Node.js_Daemon-1E293B?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
         <img src="https://img.shields.io/badge/SQLite_FTS5-1E293B?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite FTS5" />
-        <img src="https://img.shields.io/badge/Model_Context_Protocol_(MCP)-1E293B?style=flat-square&color=6366F1" alt="MCP" />
-        <img src="https://img.shields.io/badge/Ed25519_Crypto-1E293B?style=flat-square&color=38BDF8" alt="Ed25519" />
+        <img src="https://img.shields.io/badge/Model_Context_Protocol_(MCP)-1E293B?style=flat-square" alt="MCP" />
+        <img src="https://img.shields.io/badge/Ed25519_Crypto-1E293B?style=flat-square" alt="Ed25519" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -159,8 +162,8 @@
         <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Capacitor_7_(Android)-1E293B?style=flat-square&logo=capacitor&logoColor=38BDF8" alt="Capacitor" />
         <img src="https://img.shields.io/badge/Supabase_(PostgreSQL)-1E293B?style=flat-square&logo=supabase&logoColor=38BDF8" alt="Supabase" />
-        <img src="https://img.shields.io/badge/MapLibre_%C2%B7_OSM_%C2%B7_OSRM-1E293B?style=flat-square&logo=openstreetmap&logoColor=6366F1" alt="MapLibre OSM" />
-        <img src="https://img.shields.io/badge/Angular_21-1E293B?style=flat-square&logo=angular&logoColor=6366F1" alt="Angular" />
+        <img src="https://img.shields.io/badge/MapLibre_%C2%B7_OSM_%C2%B7_OSRM-1E293B?style=flat-square&logo=openstreetmap&logoColor=818CF8" alt="MapLibre OSM" />
+        <img src="https://img.shields.io/badge/Angular_21-1E293B?style=flat-square&logo=angular&logoColor=818CF8" alt="Angular" />
       </p>
     </td>
   </tr>
@@ -178,10 +181,10 @@
         <b>Plataforma de Alertas &amp; Nodos Vecinales Geolocalizados:</b> Aplicación web colaborativa de seguridad comunitaria que articula barrios mediante burbujas geolocalizadas, reporte de incidentes y emergencias en tiempo real, botón de pánico de activación inmediata, mensajería vecinal/familiar y panel cartográfico interactivo.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript_(SPA_Router)-1E293B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/PHP-1E293B?style=flat-square&logo=php&logoColor=6366F1" alt="PHP" />
+        <img src="https://img.shields.io/badge/JavaScript_(SPA_Router)-1E293B?style=flat-square&logo=javascript&logoColor=F8FAFC" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/PHP-1E293B?style=flat-square&logo=php&logoColor=818CF8" alt="PHP" />
         <img src="https://img.shields.io/badge/Leaflet.js-1E293B?style=flat-square&logo=leaflet&logoColor=38BDF8" alt="Leaflet" />
-        <img src="https://img.shields.io/badge/Bootstrap_5-1E293B?style=flat-square&logo=bootstrap&logoColor=6366F1" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/Bootstrap_5-1E293B?style=flat-square&logo=bootstrap&logoColor=818CF8" alt="Bootstrap" />
         <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-1E293B?style=flat-square&logo=html5&logoColor=38BDF8" alt="HTML5" />
       </p>
     </td>
@@ -197,7 +200,7 @@
         <b>TigerTech Business OS — Aporte Específico en Seguridad Aplicativa:</b> Proyecto colaborativo perteneciente a un tercero (plataforma comercial y CRM desarrollada en Next.js, TypeScript, PostgreSQL y Prisma). <b>Mi participación correspondió exclusivamente a una colaboración puntual enfocada en la implementación de mejoras de seguridad</b>, validación server-side y endurecimiento de controles de acceso.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Seguridad_Aplicativa_%26_Hardening-1E293B?style=flat-square&color=6366F1" alt="Seguridad Aplicativa" />
+        <img src="https://img.shields.io/badge/Seguridad_Aplicativa_%26_Hardening-1E293B?style=flat-square" alt="Seguridad Aplicativa" />
         <img src="https://img.shields.io/badge/Next.js_%2F_TypeScript-1E293B?style=flat-square&logo=nextdotjs&logoColor=38BDF8" alt="Next.js" />
         <img src="https://img.shields.io/badge/PostgreSQL_%2F_Prisma-1E293B?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
       </p>
