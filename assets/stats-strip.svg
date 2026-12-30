@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">\n  <defs>\n    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">\n      <stop offset="0%" stop-color="#38BDF8"/>\n      <stop offset="100%" stop-color="#6366F1"/>\n    </linearGradient>\n  </defs>\n  <!-- Card 1 -->\n  <rect x="0" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="0" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="150" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">+5 años</text>\n  <text x="150" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">Infraestructura TI &amp; CAD/CAM</text>\n  <!-- Card 2 -->\n  <rect x="300" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="300" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="450" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">1.962 hrs</text>\n  <text x="450" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">7 Certificaciones Especialidad</text>\n  <!-- Card 3 -->\n  <rect x="600" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="600" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="750" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">5 Sistemas</text>\n  <text x="750" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">ERP, IA Local, MCP &amp; Geo</text>\n  <!-- Card 4 -->\n  <rect x="900" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="900" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="1050" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">2026</text>\n  <text x="1050" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">Ing. en Informática Titulado</text>\n</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <defs>
+    <linearGradient id="topGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#141E33"/>
+    </linearGradient>
+    <filter id="topGlow" x="-20%" y="-250%" width="140%" height="600%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Tarjeta 1 -->
+  <rect x="12" y="10" width="285" height="90" rx="12" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" stroke-opacity="0.85"/>
+  <rect x="26" y="10" width="257" height="3.6" rx="1.8" fill="url(#topGrad)" filter="url(#topGlow)"/>
+  <text x="154.5" y="48" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="25" font-weight="700">+5 años</text>
+  <text x="154.5" y="76" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="13.5">Infraestructura TI &amp; CAD/CAM</text>
+  <path d="M263 30 L271 34.5 L271 45 L263 49.5 L255 45 L255 34.5 Z" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.1"/>
+
+  <!-- Tarjeta 2 -->
+  <rect x="309" y="10" width="285" height="90" rx="12" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" stroke-opacity="0.85"/>
+  <rect x="323" y="10" width="257" height="3.6" rx="1.8" fill="url(#topGrad)" filter="url(#topGlow)"/>
+  <text x="451.5" y="48" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="25" font-weight="700">1.962 hrs</text>
+  <text x="451.5" y="76" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="13.5">7 Certificaciones Especialidad</text>
+  <path d="M560 30 L568 34.5 L568 45 L560 49.5 L552 45 L552 34.5 Z" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.1"/>
+
+  <!-- Tarjeta 3 -->
+  <rect x="606" y="10" width="285" height="90" rx="12" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" stroke-opacity="0.85"/>
+  <rect x="620" y="10" width="257" height="3.6" rx="1.8" fill="url(#topGrad)" filter="url(#topGlow)"/>
+  <text x="748.5" y="48" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="25" font-weight="700">5 Sistemas</text>
+  <text x="748.5" y="76" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="13.5">ERP, IA Local, MCP &amp; Geo</text>
+  <path d="M857 30 L865 34.5 L865 45 L857 49.5 L849 45 L849 34.5 Z" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.1"/>
+
+  <!-- Tarjeta 4 -->
+  <rect x="903" y="10" width="285" height="90" rx="12" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" stroke-opacity="0.85"/>
+  <rect x="917" y="10" width="257" height="3.6" rx="1.8" fill="url(#topGrad)" filter="url(#topGlow)"/>
+  <text x="1045.5" y="48" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="25" font-weight="700">2026</text>
+  <text x="1045.5" y="76" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI','SF Pro Display',Inter,system-ui,-apple-system,sans-serif" font-size="13.5">Ing. en Informática Titulado</text>
+  <path d="M1154 30 L1162 34.5 L1162 45 L1154 49.5 L1146 45 L1146 34.5 Z" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.1"/>
+</svg>
