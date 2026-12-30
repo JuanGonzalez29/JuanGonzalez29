@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Juan Pablo González — Ingeniero en Informática · Full-Stack, Desktop &amp; IA Aplicada" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Dev 3D Neón — Full-Stack, Desktop, Infraestructura TI &amp; IA Aplicada" />
 
   <br/><br/>
 
