@@ -62,7 +62,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>Infraestructura & SO</b></td>
+    <td><b>Infraestructura & SO</td>
     <td>
       <img src="https://img.shields.io/badge/Linux_Admin-1E293B?style=flat-square&logo=linux&logoColor=38BDF8" alt="Linux" />
       <img src="./assets/windows-server-badge.svg" alt="Windows Server" />
