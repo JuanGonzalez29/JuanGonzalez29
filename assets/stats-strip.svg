@@ -1,1 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">\n  <defs>\n    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">\n      <stop offset="0%" stop-color="#38BDF8"/>\n      <stop offset="100%" stop-color="#6366F1"/>\n    </linearGradient>\n  </defs>\n  <!-- Card 1 -->\n  <rect x="0" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="0" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="150" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">+5 años</text>\n  <text x="150" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">Infraestructura TI &amp; CAD/CAM</text>\n  <!-- Card 2 -->\n  <rect x="300" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="300" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="450" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">1.962 hrs</text>\n  <text x="450" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">7 Certificaciones Especialidad</text>\n  <!-- Card 3 -->\n  <rect x="600" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="600" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="750" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">5 Sistemas</text>\n  <text x="750" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">ERP, IA Local, MCP &amp; Geo</text>\n  <!-- Card 4 -->\n  <rect x="900" y="0" width="300" height="15" fill="url(#cardGrad)"/>\n  <rect x="900" y="15" width="300" height="95" fill="#0F172A"/>\n  <text x="1050" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18">2026</text>\n  <text x="1050" y="80" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="16">Ing. en Informática Titulado</text>\n</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Métricas profesionales verificadas">
+  <defs>
+    <style>
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      .bar-anim { animation: barPulse 4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .bar-anim { animation: none !important; }
+      }
+    </style>
+
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="topNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <filter id="neonSoft" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 6)">
+    <rect x="0.5" y="0.5" width="284" height="98" rx="12" fill="url(#hudBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="14" y="0.5" width="256" height="3.5" rx="1.75" fill="url(#topNeon)" filter="url(#neonSoft)" class="bar-anim"/>
+    <text x="142" y="47" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="25" font-weight="800">+5 años</text>
+    <text x="142" y="74" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">Infraestructura TI &amp; CAD/CAM</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(305, 6)">
+    <rect x="0.5" y="0.5" width="284" height="98" rx="12" fill="url(#hudBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="14" y="0.5" width="256" height="3.5" rx="1.75" fill="url(#topNeon)" filter="url(#neonSoft)" class="bar-anim"/>
+    <text x="142" y="47" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="25" font-weight="800">1.962 hrs</text>
+    <text x="142" y="74" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">7 Certificaciones Especialidad</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(610, 6)">
+    <rect x="0.5" y="0.5" width="284" height="98" rx="12" fill="url(#hudBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="14" y="0.5" width="256" height="3.5" rx="1.75" fill="url(#topNeon)" filter="url(#neonSoft)" class="bar-anim"/>
+    <text x="142" y="47" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="25" font-weight="800">5 Sistemas</text>
+    <text x="142" y="74" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">ERP, IA Local, MCP &amp; Geo</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(915, 6)">
+    <rect x="0.5" y="0.5" width="284" height="98" rx="12" fill="url(#hudBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="14" y="0.5" width="256" height="3.5" rx="1.75" fill="url(#topNeon)" filter="url(#neonSoft)" class="bar-anim"/>
+    <text x="142" y="47" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="25" font-weight="800">2026</text>
+    <text x="142" y="74" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', 'SF Pro Display', Inter, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">Ing. en Informática Titulado</text>
+  </g>
+</svg>

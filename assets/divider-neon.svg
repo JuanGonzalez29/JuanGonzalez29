@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18">\n  <defs>\n    <linearGradient id="dividerGrad" x1="0%" y1="0%" x2="100%" y2="0%">\n      <stop offset="0%" stop-color="transparent"/>\n      <stop offset="40%" stop-color="#6366F1"/>\n      <stop offset="70%" stop-color="#38BDF8"/>\n      <stop offset="100%" stop-color="transparent"/>\n    </linearGradient>\n    <filter id="blur">\n      <feGaussianBlur stdDeviation="1"/>\n    </filter>\n  </defs>\n  <line x1="0" y1="8" x2="1200" y2="8" stroke="url(#dividerGrad)" stroke-width="1" filter="url(#blur)"/>\n</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#6366F1" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#6366F1" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-5%" y="-150%" width="110%" height="400%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="20" y1="9" x2="1180" y2="9" stroke="url(#divGrad)" stroke-width="1.5" filter="url(#divGlow)"/>
+  <polygon points="600,5 605,9 600,13 595,9" fill="#38BDF8" fill-opacity="0.85"/>
+</svg>
